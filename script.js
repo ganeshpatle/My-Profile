@@ -16,6 +16,7 @@ $("foot").textContent = "© " + new Date().getFullYear() + " " + C.name;
 const btn = (t, h, m) => { const a = el("a", "btn" + (m ? " main" : ""), t); a.href = h; if (h.startsWith("http")) { a.target = "_blank"; a.rel = "noopener" } return a };
 $("cta").append(btn("View projects", "#projects", 1), btn("GitHub", gh));
 if (C.links.resume) $("cta").append(btn("Resume", C.links.resume));
+$("githubLink").append(btn("Visit GitHub Profile", gh, 1));
 $("contactLinks").append(btn("GitHub", gh, 1));
 if (C.links.email) $("contactLinks").append(btn("Email", "mailto:" + C.links.email));
 if (C.links.linkedin) $("contactLinks").append(btn("LinkedIn", C.links.linkedin));
