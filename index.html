@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<header>
+  <a class="brand" id="brand" href="#top"></a>
+  <nav>
+    <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#github">GitHub</a><a href="#contact">Contact</a>
+    <button id="theme" aria-label="Toggle light or dark theme">◐</button>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="intro">
+      <p id="hello"></p>
+      <h1 id="name"></h1>
+      <h2><span id="typed"></span><i class="caret"></i></h2>
+      <p class="bio" id="bio"></p>
+      <div class="cta" id="cta"></div>
+    </div>
+    <div class="scene" id="scene">
+      <div class="badge" id="badge" tabindex="0" role="button" aria-label="Flip my ID badge">
+        <div class="face front">
+          <div class="photo"><span id="initials"></span><img id="photo" alt=""></div>
+          <b id="bname"></b><span id="brole"></span><em>Click to flip</em>
+        </div>
+        <div class="face back"><ul id="facts"></ul></div>
+      </div>
+    </div>
+  </section>
+  <section id="skills"><h2>Skills</h2><div class="ring-wrap"><div class="ring" id="ring"></div></div></section>
+  <section id="projects"><h2>Projects</h2><div class="grid" id="projectGrid"></div></section>
+  <section id="github"><h2>Live from GitHub</h2><div class="stats" id="stats"></div><div class="repos" id="repos"></div></section>
+  <section id="contact"><h2>Let's work together</h2><div class="cta" id="contactLinks"></div></section>
+</main>
+<footer id="foot"></footer>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
